@@ -13,7 +13,8 @@ No live systems. No offensive tooling.
 
 | Report | Target | Category |
 |---|---|---|
-| _Coming soon_ | OWASP Juice Shop | OWASP Top 10 |
+| [SQL Injection in `/rest/user/login`](reports/01-sql-injection-login.md) | OWASP Juice Shop | A03:2021 Injection |
+| [Missing Ownership Check in `/rest/products/reviews`](reports/02-missing-ownership-check-reviews.md) | OWASP Juice Shop | A01:2021 Broken Access Control |
 
 ## Report format
 
